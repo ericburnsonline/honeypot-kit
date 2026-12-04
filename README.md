@@ -165,7 +165,7 @@ honeypot-kit menu                          # launch TUI
 
 ## Integrations
 
-Integrations follow a three-stage model: Stage 1 (overview doc), Stage 2 (working installable integration via CLI), Stage 3 (DIY guide).
+Installable integrations follow a three-stage model: Stage 1 (overview doc), Stage 2 (working installable integration via CLI), Stage 3 (DIY guide).
 
 | Integration | Stage 1 | Stage 2 | Stage 3 |
 |-------------|---------|---------|---------|
@@ -177,6 +177,17 @@ Integrations follow a three-stage model: Stage 1 (overview doc), Stage 2 (workin
 | SIEM (Wazuh) | Planned | Planned | Planned |
 | Claude AI analysis | Planned | Planned | Planned |
 
+
+### Educational Integration Guides
+
+Standalone learning resources that use Honeypot Kit to explore enterprise technologies, architecture, APIs, and practical use cases. These guides include hands-on exercises, technical interview preparation, customer demonstration scenarios, and enterprise design considerations.
+
+They are independent educational resources, not installable integrations. Many exercises can be completed without access to a commercial platform.
+
+| Technology | Educational Focus | Guide |
+| --- | --- | --- |
+| Leena AI | Agentic AI, governed workflows, enterprise automation | [Integration Guide](docs/integrations/leena-ai.md) |
+| Hex | Data analytics, Python, SQL, notebooks, semantic modeling, AI-assisted exploration | [Integration Guide](docs/integrations/hex.md) |
 ---
 
 ## Architecture

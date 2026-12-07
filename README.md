@@ -188,6 +188,7 @@ They are independent educational resources, not installable integrations. Many e
 | --- | --- | --- |
 | Leena AI | Agentic AI, governed workflows, enterprise automation | [Integration Guide](docs/integrations/leena-ai.md) |
 | Hex | Data analytics, Python, SQL, notebooks, semantic modeling, AI-assisted exploration | [Integration Guide](docs/integrations/hex.md) |
+| Cohesity | Data protection, recovery validation, REST APIs, cyber resilience | [Integration Guide](docs/integrations/cohesity.md) |
 | Drata | Governance, risk and compliance, automated evidence collection, continuous control monitoring, partner integrations | [Integration Guide](docs/integrations/drata.md) |
 ---
 
